@@ -3,3 +3,7 @@ node_modules/
 package-lock.json
 .env*
 *.env*
+.claude/settings.local.json
+
+# Local-only planning docs (PRD, designs, plans, research)
+docs/
